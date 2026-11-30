@@ -1,47 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-11-28 02:29:57",
-  "started_at": "2026-11-28 02:28:29",
-  "finished_at": "2026-11-28 02:29:57",
-  "duration_seconds": 88.3,
-  "duration_text": "1m 28s",
+  "generated_at": "2026-11-30 18:18:50",
+  "started_at": "2026-11-30 18:17:20",
+  "finished_at": "2026-11-30 18:18:50",
+  "duration_seconds": 90.2,
+  "duration_text": "1m 30s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 3,
+  "candidates": 1,
   "data": [
     {
-      "ticker": "AADI.JK",
-      "price": 10450.0,
-      "spike_ratio": 2.62,
-      "hist_age": "+1",
-      "macd_hist": 21.61,
-      "value": "381.85B",
-      "ema20": 10313.51,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "ADRO.JK",
-      "price": 2430.0,
-      "spike_ratio": 2.8,
-      "hist_age": "+1",
-      "macd_hist": 6.25,
-      "value": "88.72B",
-      "ema20": 2377.75,
+      "ticker": "AMMN.JK",
+      "price": 3550.0,
+      "spike_ratio": 1.89,
+      "hist_age": "+2",
+      "macd_hist": 30.57,
+      "value": "215.53B",
+      "ema20": 3465.73,
       "ema20_break_age": "+1",
       "quality": "HIGH"
-    },
-    {
-      "ticker": "TOBA.JK",
-      "price": 412.0,
-      "spike_ratio": 7.0,
-      "hist_age": "+4",
-      "macd_hist": 5.27,
-      "value": "35.79B",
-      "ema20": 370.31,
-      "ema20_break_age": "+1",
-      "quality": "LOW"
     }
   ]
 }
