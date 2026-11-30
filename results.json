@@ -1,27 +1,40 @@
 {
   "status": "success",
-  "generated_at": "2026-12-01 04:17:34",
-  "started_at": "2026-12-01 04:12:59",
-  "finished_at": "2026-12-01 04:17:34",
-  "duration_seconds": 274.1,
-  "duration_text": "4m 34s",
+  "generated_at": "2026-12-01 05:15:02",
+  "started_at": "2026-12-01 05:11:15",
+  "finished_at": "2026-12-01 05:15:02",
+  "duration_seconds": 227.0,
+  "duration_text": "3m 47s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 43,
-  "candidates": 1,
+  "candidates": 2,
   "data": [
     {
-      "ticker": "BBNI.JK",
-      "ob_range": "3440-3370",
-      "sl": 3368,
-      "sl_pct": 2.1,
-      "tp": 3710.0,
-      "tp_pct": 7.8,
-      "rr": 3.77,
-      "distance": 4.94,
-      "bos_age": 10,
-      "ob_size": 1.94,
-      "score": 79.59
+      "ticker": "SMRA.JK",
+      "ob_range": "274-270",
+      "sl": 269,
+      "sl_pct": 1.5,
+      "tp": 286.0,
+      "tp_pct": 4.4,
+      "rr": 2.94,
+      "distance": 4.38,
+      "bos_age": 4,
+      "ob_size": 1.4,
+      "score": 76.87
+    },
+    {
+      "ticker": "TGUK.JK",
+      "ob_range": "83-75",
+      "sl": 74,
+      "sl_pct": 9.8,
+      "tp": 133.0,
+      "tp_pct": 60.2,
+      "rr": 6.13,
+      "distance": 4.82,
+      "bos_age": 6,
+      "ob_size": 9.2,
+      "score": 70.15
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 04:19:32",
+  "updated_at": "2026-12-01 05:16:45",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,69 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-01 05:16:45",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 42s",
+      "data": [
+        {
+          "ticker": "AMMN.JK",
+          "price": 3550.0,
+          "spike_ratio": 1.89,
+          "hist_age": "+2",
+          "macd_hist": 30.57,
+          "value": "215.53B",
+          "ema20": 3465.73,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-01 05:15:02",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "3m 47s",
+      "data": [
+        {
+          "ticker": "SMRA.JK",
+          "ob_range": "274-270",
+          "sl": 269,
+          "sl_pct": 1.5,
+          "tp": 286.0,
+          "tp_pct": 4.4,
+          "rr": 2.94,
+          "distance": 4.38,
+          "bos_age": 4,
+          "ob_size": 1.4,
+          "score": 76.87
+        },
+        {
+          "ticker": "TGUK.JK",
+          "ob_range": "83-75",
+          "sl": 74,
+          "sl_pct": 9.8,
+          "tp": 133.0,
+          "tp_pct": 60.2,
+          "rr": 6.13,
+          "distance": 4.82,
+          "bos_age": 6,
+          "ob_size": 9.2,
+          "score": 70.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "15:00",
