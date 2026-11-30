@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 18:18:51",
+  "updated_at": "2026-11-30 20:22:12",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,69 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "10:00",
+      "cron": "5 3 * * 1-5",
+      "generated_at": "2026-11-30 20:22:12",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 49s",
+      "data": [
+        {
+          "ticker": "AMMN.JK",
+          "price": 3550.0,
+          "spike_ratio": 1.89,
+          "hist_age": "+2",
+          "macd_hist": 30.57,
+          "value": "215.53B",
+          "ema20": 3465.73,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "10:00",
+      "cron": "5 3 * * 1-5",
+      "generated_at": "2026-11-30 20:20:22",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "4m 4s",
+      "data": [
+        {
+          "ticker": "SMRA.JK",
+          "ob_range": "274-270",
+          "sl": 269,
+          "sl_pct": 1.5,
+          "tp": 286.0,
+          "tp_pct": 4.4,
+          "rr": 2.94,
+          "distance": 4.38,
+          "bos_age": 4,
+          "ob_size": 1.4,
+          "score": 76.87
+        },
+        {
+          "ticker": "TGUK.JK",
+          "ob_range": "83-75",
+          "sl": 74,
+          "sl_pct": 9.8,
+          "tp": 133.0,
+          "tp_pct": 60.2,
+          "rr": 6.13,
+          "distance": 4.82,
+          "bos_age": 6,
+          "ob_size": 9.2,
+          "score": 70.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "09:00",
@@ -14824,108 +14887,6 @@
       "processed": 962,
       "errors": 41,
       "duration_text": "6m 0s",
-      "data": []
-    },
-    {
-      "scanner": "MACD",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-10-30 19:48:43",
-      "candidates": 7,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 53s",
-      "data": [
-        {
-          "ticker": "BINA.JK",
-          "price": 3950.0,
-          "spike_ratio": 0.22,
-          "hist_age": "+1",
-          "macd_hist": 3.87,
-          "value": "20.86B",
-          "ema20": 3946.5,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "KLBF.JK",
-          "price": 730.0,
-          "spike_ratio": 0.83,
-          "hist_age": "+1",
-          "macd_hist": 1.03,
-          "value": "46.20B",
-          "ema20": 728.93,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "POWR.JK",
-          "price": 960.0,
-          "spike_ratio": 2.14,
-          "hist_age": "+1",
-          "macd_hist": 1.22,
-          "value": "16.10B",
-          "ema20": 927.03,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "ABMM.JK",
-          "price": 2600.0,
-          "spike_ratio": 2.56,
-          "hist_age": "+1",
-          "macd_hist": 2.29,
-          "value": "5.41B",
-          "ema20": 2564.38,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "AADI.JK",
-          "price": 11475.0,
-          "spike_ratio": 1.23,
-          "hist_age": "+4",
-          "macd_hist": 15.69,
-          "value": "98.12B",
-          "ema20": 11341.83,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "DSNG.JK",
-          "price": 1550.0,
-          "spike_ratio": 3.98,
-          "hist_age": "+4",
-          "macd_hist": 15.64,
-          "value": "17.51B",
-          "ema20": 1450.89,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "MPMX.JK",
-          "price": 1020.0,
-          "spike_ratio": 1.1,
-          "hist_age": "+6",
-          "macd_hist": 1.01,
-          "value": "7.06B",
-          "ema20": 1013.9,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        }
-      ]
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-10-30 19:46:49",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "4m 39s",
       "data": []
     }
   ]
