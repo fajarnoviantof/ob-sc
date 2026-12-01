@@ -1,27 +1,27 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 03:49:13",
-  "started_at": "2026-12-02 03:44:53",
-  "finished_at": "2026-12-02 03:49:13",
-  "duration_seconds": 259.2,
-  "duration_text": "4m 19s",
+  "generated_at": "2026-12-02 05:31:46",
+  "started_at": "2026-12-02 05:27:38",
+  "finished_at": "2026-12-02 05:31:46",
+  "duration_seconds": 247.7,
+  "duration_text": "4m 7s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 43,
   "candidates": 2,
   "data": [
     {
-      "ticker": "SMRA.JK",
-      "ob_range": "274-270",
-      "sl": 269,
-      "sl_pct": 1.5,
-      "tp": 286.0,
-      "tp_pct": 4.4,
-      "rr": 2.94,
-      "distance": 4.38,
-      "bos_age": 4,
-      "ob_size": 1.4,
-      "score": 76.87
+      "ticker": "CMRY.JK",
+      "ob_range": "4140-4120",
+      "sl": 4119,
+      "sl_pct": 0.5,
+      "tp": 4440.0,
+      "tp_pct": 7.2,
+      "rr": 14.8,
+      "distance": 4.83,
+      "bos_age": 1,
+      "ob_size": 0.46,
+      "score": 89.97
     },
     {
       "ticker": "TGUK.JK",
@@ -31,10 +31,10 @@
       "tp": 133.0,
       "tp_pct": 60.2,
       "rr": 6.13,
-      "distance": 4.82,
-      "bos_age": 6,
-      "ob_size": 9.2,
-      "score": 70.15
+      "distance": 3.61,
+      "bos_age": 7,
+      "ob_size": 9.3,
+      "score": 70.26
     }
   ]
 }
