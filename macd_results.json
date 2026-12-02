@@ -1,25 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 11:17:52",
-  "started_at": "2026-12-02 11:16:23",
-  "finished_at": "2026-12-02 11:17:52",
-  "duration_seconds": 89.4,
-  "duration_text": "1m 29s",
+  "generated_at": "2026-12-02 12:45:03",
+  "started_at": "2026-12-02 12:43:41",
+  "finished_at": "2026-12-02 12:45:03",
+  "duration_seconds": 82.2,
+  "duration_text": "1m 22s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "ADMR.JK",
-      "price": 1210.0,
-      "spike_ratio": 0.2,
-      "hist_age": "+2",
-      "macd_hist": 6.89,
-      "value": "24.57B",
-      "ema20": 1208.7,
-      "ema20_break_age": "+1",
-      "quality": "HIGH"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
