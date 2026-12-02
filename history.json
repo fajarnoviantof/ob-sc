@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:10:46",
+  "updated_at": "2026-12-02 11:17:52",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,82 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "14:00",
+      "cron": "5 7 * * 1-5",
+      "generated_at": "2026-12-02 11:17:52",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 29s",
+      "data": [
+        {
+          "ticker": "ADMR.JK",
+          "price": 1210.0,
+          "spike_ratio": 0.2,
+          "hist_age": "+2",
+          "macd_hist": 6.89,
+          "value": "24.57B",
+          "ema20": 1208.7,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "14:00",
+      "cron": "5 7 * * 1-5",
+      "generated_at": "2026-12-02 11:16:22",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "3m 21s",
+      "data": [
+        {
+          "ticker": "NETV.JK",
+          "ob_range": "28-27",
+          "sl": 26,
+          "sl_pct": 3.6,
+          "tp": 34.0,
+          "tp_pct": 21.4,
+          "rr": 5.89,
+          "distance": 3.57,
+          "bos_age": 3,
+          "ob_size": 3.45,
+          "score": 86.34
+        },
+        {
+          "ticker": "CMRY.JK",
+          "ob_range": "4140-4120",
+          "sl": 4119,
+          "sl_pct": 0.5,
+          "tp": 4190.0,
+          "tp_pct": 1.2,
+          "rr": 2.47,
+          "distance": 4.11,
+          "bos_age": 2,
+          "ob_size": 0.46,
+          "score": 71.57
+        },
+        {
+          "ticker": "TGUK.JK",
+          "ob_range": "83-75",
+          "sl": 74,
+          "sl_pct": 9.8,
+          "tp": 133.0,
+          "tp_pct": 60.2,
+          "rr": 6.13,
+          "distance": 4.82,
+          "bos_age": 8,
+          "ob_size": 9.2,
+          "score": 68.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "13:00",

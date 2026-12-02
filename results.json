@@ -1,27 +1,40 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 09:08:17",
-  "started_at": "2026-12-02 09:03:25",
-  "finished_at": "2026-12-02 09:08:17",
-  "duration_seconds": 291.1,
-  "duration_text": "4m 51s",
+  "generated_at": "2026-12-02 11:16:22",
+  "started_at": "2026-12-02 11:13:01",
+  "finished_at": "2026-12-02 11:16:22",
+  "duration_seconds": 201.0,
+  "duration_text": "3m 21s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 43,
-  "candidates": 2,
+  "candidates": 3,
   "data": [
+    {
+      "ticker": "NETV.JK",
+      "ob_range": "28-27",
+      "sl": 26,
+      "sl_pct": 3.6,
+      "tp": 34.0,
+      "tp_pct": 21.4,
+      "rr": 5.89,
+      "distance": 3.57,
+      "bos_age": 3,
+      "ob_size": 3.45,
+      "score": 86.34
+    },
     {
       "ticker": "CMRY.JK",
       "ob_range": "4140-4120",
       "sl": 4119,
       "sl_pct": 0.5,
-      "tp": 4440.0,
-      "tp_pct": 7.2,
-      "rr": 14.8,
-      "distance": 4.83,
-      "bos_age": 1,
+      "tp": 4190.0,
+      "tp_pct": 1.2,
+      "rr": 2.47,
+      "distance": 4.11,
+      "bos_age": 2,
       "ob_size": 0.46,
-      "score": 89.97
+      "score": 71.57
     },
     {
       "ticker": "TGUK.JK",
@@ -31,10 +44,10 @@
       "tp": 133.0,
       "tp_pct": 60.2,
       "rr": 6.13,
-      "distance": 3.61,
-      "bos_age": 7,
-      "ob_size": 9.3,
-      "score": 70.26
+      "distance": 4.82,
+      "bos_age": 8,
+      "ob_size": 9.2,
+      "score": 68.15
     }
   ]
 }
