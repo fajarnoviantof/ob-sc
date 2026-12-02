@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "generated_at": "2026-12-02 05:33:41",
-  "started_at": "2026-12-02 05:31:46",
-  "finished_at": "2026-12-02 05:33:41",
-  "duration_seconds": 114.8,
-  "duration_text": "1m 54s",
+  "generated_at": "2026-12-02 09:10:46",
+  "started_at": "2026-12-02 09:08:17",
+  "finished_at": "2026-12-02 09:10:46",
+  "duration_seconds": 149.2,
+  "duration_text": "2m 29s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 4,
+  "candidates": 3,
   "data": [
     {
       "ticker": "DMAS.JK",
@@ -18,17 +18,6 @@
       "macd_hist": 0.05,
       "value": "8.46B",
       "ema20": 166.18,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "UNTR.JK",
-      "price": 24700.0,
-      "spike_ratio": 3.5,
-      "hist_age": "+1",
-      "macd_hist": 53.76,
-      "value": "84.49B",
-      "ema20": 23931.54,
       "ema20_break_age": "+1",
       "quality": "MED"
     },
