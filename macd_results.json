@@ -1,9 +1,9 @@
 {
   "status": "success",
-  "generated_at": "2026-12-03 17:10:26",
-  "started_at": "2026-12-03 17:09:28",
-  "finished_at": "2026-12-03 17:10:26",
-  "duration_seconds": 58.7,
+  "generated_at": "2026-12-03 18:08:41",
+  "started_at": "2026-12-03 18:07:43",
+  "finished_at": "2026-12-03 18:08:41",
+  "duration_seconds": 58.3,
   "duration_text": "0m 58s",
   "total_tickers": 962,
   "processed": 962,
