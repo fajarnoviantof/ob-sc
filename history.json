@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 10:44:05",
+  "updated_at": "2026-12-03 14:02:12",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,93 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-03 14:02:12",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 0s",
+      "data": [
+        {
+          "ticker": "ARCI.JK",
+          "price": 905.0,
+          "spike_ratio": 1.2,
+          "hist_age": "+5",
+          "macd_hist": 16.93,
+          "value": "36.54B",
+          "ema20": 881.59,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        },
+        {
+          "ticker": "PSAB.JK",
+          "price": 408.0,
+          "spike_ratio": 1.17,
+          "hist_age": "+6",
+          "macd_hist": 3.9,
+          "value": "16.90B",
+          "ema20": 406.52,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-03 14:01:11",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "2m 54s",
+      "data": [
+        {
+          "ticker": "GOLD.JK",
+          "ob_range": "252-250",
+          "sl": 249,
+          "sl_pct": 0.8,
+          "tp": 276.0,
+          "tp_pct": 9.5,
+          "rr": 11.75,
+          "distance": 4.76,
+          "bos_age": 2,
+          "ob_size": 0.76,
+          "score": 91.67
+        },
+        {
+          "ticker": "BBMD.JK",
+          "ob_range": "1980-1975",
+          "sl": 1974,
+          "sl_pct": 0.3,
+          "tp": 2000.0,
+          "tp_pct": 1.0,
+          "rr": 3.88,
+          "distance": 3.54,
+          "bos_age": 1,
+          "ob_size": 0.24,
+          "score": 72.99
+        },
+        {
+          "ticker": "CMRY.JK",
+          "ob_range": "4140-4120",
+          "sl": 4119,
+          "sl_pct": 0.5,
+          "tp": 4190.0,
+          "tp_pct": 1.2,
+          "rr": 2.47,
+          "distance": 3.86,
+          "bos_age": 3,
+          "ob_size": 0.47,
+          "score": 70.81
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
