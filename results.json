@@ -1,28 +1,15 @@
 {
   "status": "success",
-  "generated_at": "2026-12-03 08:57:36",
-  "started_at": "2026-12-03 08:55:23",
-  "finished_at": "2026-12-03 08:57:36",
-  "duration_seconds": 133.7,
-  "duration_text": "2m 13s",
+  "generated_at": "2026-12-03 10:42:36",
+  "started_at": "2026-12-03 10:39:22",
+  "finished_at": "2026-12-03 10:42:36",
+  "duration_seconds": 194.0,
+  "duration_text": "3m 14s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 43,
-  "candidates": 6,
+  "candidates": 4,
   "data": [
-    {
-      "ticker": "GOLD.JK",
-      "ob_range": "252-250",
-      "sl": 249,
-      "sl_pct": 0.8,
-      "tp": 276.0,
-      "tp_pct": 9.5,
-      "rr": 11.75,
-      "distance": 4.76,
-      "bos_age": 1,
-      "ob_size": 0.76,
-      "score": 92.67
-    },
     {
       "ticker": "SMRA.JK",
       "ob_range": "274-270",
@@ -31,23 +18,10 @@
       "tp": 296.0,
       "tp_pct": 8.0,
       "rr": 5.39,
-      "distance": 3.65,
-      "bos_age": 6,
-      "ob_size": 1.41,
-      "score": 86.54
-    },
-    {
-      "ticker": "NETV.JK",
-      "ob_range": "28-27",
-      "sl": 26,
-      "sl_pct": 3.6,
-      "tp": 34.0,
-      "tp_pct": 21.4,
-      "rr": 5.89,
-      "distance": 3.57,
-      "bos_age": 3,
-      "ob_size": 3.45,
-      "score": 86.34
+      "distance": 2.19,
+      "bos_age": 7,
+      "ob_size": 1.43,
+      "score": 86.98
     },
     {
       "ticker": "BBMD.JK",
@@ -71,9 +45,9 @@
       "tp_pct": 1.2,
       "rr": 2.47,
       "distance": 3.86,
-      "bos_age": 2,
+      "bos_age": 3,
       "ob_size": 0.47,
-      "score": 71.81
+      "score": 70.81
     },
     {
       "ticker": "TGUK.JK",
@@ -83,10 +57,10 @@
       "tp": 133.0,
       "tp_pct": 60.2,
       "rr": 6.13,
-      "distance": 3.61,
-      "bos_age": 8,
-      "ob_size": 9.3,
-      "score": 69.26
+      "distance": 4.82,
+      "bos_age": 9,
+      "ob_size": 9.2,
+      "score": 67.15
     }
   ]
 }
