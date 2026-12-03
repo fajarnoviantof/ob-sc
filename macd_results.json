@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "generated_at": "2026-12-03 15:57:23",
-  "started_at": "2026-12-03 15:55:56",
-  "finished_at": "2026-12-03 15:57:23",
-  "duration_seconds": 86.8,
-  "duration_text": "1m 26s",
+  "generated_at": "2026-12-03 17:10:26",
+  "started_at": "2026-12-03 17:09:28",
+  "finished_at": "2026-12-03 17:10:26",
+  "duration_seconds": 58.7,
+  "duration_text": "0m 58s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 4,
+  "candidates": 2,
   "data": [
     {
       "ticker": "TINS.JK",
@@ -16,19 +16,8 @@
       "spike_ratio": 0.83,
       "hist_age": "+3",
       "macd_hist": 37.48,
-      "value": "147.85B",
+      "value": "155.15B",
       "ema20": 3268.5,
-      "ema20_break_age": "+1",
-      "quality": "HIGH"
-    },
-    {
-      "ticker": "INDY.JK",
-      "price": 1700.0,
-      "spike_ratio": 0.43,
-      "hist_age": "+4",
-      "macd_hist": 33.55,
-      "value": "47.18B",
-      "ema20": 1698.58,
       "ema20_break_age": "+1",
       "quality": "HIGH"
     },
@@ -38,19 +27,8 @@
       "spike_ratio": 1.05,
       "hist_age": "+5",
       "macd_hist": 16.61,
-      "value": "51.56B",
+      "value": "54.45B",
       "ema20": 881.12,
-      "ema20_break_age": "+1",
-      "quality": "HIGH"
-    },
-    {
-      "ticker": "PSAB.JK",
-      "price": 408.0,
-      "spike_ratio": 1.17,
-      "hist_age": "+6",
-      "macd_hist": 3.9,
-      "value": "32.06B",
-      "ema20": 406.52,
       "ema20_break_age": "+1",
       "quality": "HIGH"
     }
