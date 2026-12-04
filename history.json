@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 12:09:18",
+  "updated_at": "2026-12-04 21:46:22",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,57 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-04 21:46:22",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 53s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-04 21:44:28",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 43,
+      "duration_text": "3m 56s",
+      "data": [
+        {
+          "ticker": "GOLD.JK",
+          "ob_range": "252-250",
+          "sl": 249,
+          "sl_pct": 0.8,
+          "tp": 276.0,
+          "tp_pct": 9.5,
+          "rr": 11.75,
+          "distance": 2.38,
+          "bos_age": 3,
+          "ob_size": 0.78,
+          "score": 93.03
+        },
+        {
+          "ticker": "CMRY.JK",
+          "ob_range": "4140-4120",
+          "sl": 4119,
+          "sl_pct": 0.5,
+          "tp": 4190.0,
+          "tp_pct": 1.2,
+          "rr": 2.47,
+          "distance": 3.86,
+          "bos_age": 4,
+          "ob_size": 0.47,
+          "score": 69.81
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
@@ -15815,158 +15866,6 @@
       "processed": 962,
       "errors": 41,
       "duration_text": "3m 26s",
-      "data": [
-        {
-          "ticker": "CSRA.JK",
-          "ob_range": "615-580",
-          "sl": 579,
-          "sl_pct": 5.8,
-          "tp": 735.0,
-          "tp_pct": 19.5,
-          "rr": 3.36,
-          "distance": 4.07,
-          "bos_age": 3,
-          "ob_size": 5.47,
-          "score": 81.66
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-11-03 21:05:57",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 26s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-11-03 21:04:30",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "3m 6s",
-      "data": [
-        {
-          "ticker": "CSRA.JK",
-          "ob_range": "615-580",
-          "sl": 579,
-          "sl_pct": 5.8,
-          "tp": 735.0,
-          "tp_pct": 19.5,
-          "rr": 3.36,
-          "distance": 4.07,
-          "bos_age": 3,
-          "ob_size": 5.47,
-          "score": 81.66
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-03 18:55:20",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 52s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-03 18:53:27",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "4m 14s",
-      "data": [
-        {
-          "ticker": "CSRA.JK",
-          "ob_range": "615-580",
-          "sl": 579,
-          "sl_pct": 5.8,
-          "tp": 735.0,
-          "tp_pct": 19.5,
-          "rr": 3.36,
-          "distance": 4.07,
-          "bos_age": 3,
-          "ob_size": 5.47,
-          "score": 81.66
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "10:00",
-      "cron": "5 3 * * 1-5",
-      "generated_at": "2026-11-03 17:45:57",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 28s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "10:00",
-      "cron": "5 3 * * 1-5",
-      "generated_at": "2026-11-03 17:44:28",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "3m 20s",
-      "data": [
-        {
-          "ticker": "CSRA.JK",
-          "ob_range": "615-580",
-          "sl": 579,
-          "sl_pct": 5.8,
-          "tp": 735.0,
-          "tp_pct": 19.5,
-          "rr": 3.36,
-          "distance": 4.07,
-          "bos_age": 3,
-          "ob_size": 5.47,
-          "score": 81.66
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "09:00",
-      "cron": "5 2 * * 1-5",
-      "generated_at": "2026-11-03 16:14:10",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "2m 15s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "09:00",
-      "cron": "5 2 * * 1-5",
-      "generated_at": "2026-11-03 16:11:54",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "3m 57s",
       "data": [
         {
           "ticker": "CSRA.JK",
