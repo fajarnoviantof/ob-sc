@@ -1,13 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-04 22:48:56",
-  "started_at": "2026-12-04 22:46:26",
-  "finished_at": "2026-12-04 22:48:56",
-  "duration_seconds": 150.1,
-  "duration_text": "2m 30s",
+  "generated_at": "2026-12-04 23:55:39",
+  "started_at": "2026-12-04 23:52:15",
+  "finished_at": "2026-12-04 23:55:39",
+  "duration_seconds": 204.4,
+  "duration_text": "3m 24s",
   "total_tickers": 962,
   "processed": 962,
-  "errors": 44,
+  "errors": 43,
   "candidates": 2,
   "data": [
     {
