@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:08:12",
+  "updated_at": "2026-12-04 12:09:18",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,44 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-04 12:09:18",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 2s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-04 12:08:15",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 44,
+      "duration_text": "2m 11s",
+      "data": [
+        {
+          "ticker": "CMRY.JK",
+          "ob_range": "4140-4120",
+          "sl": 4119,
+          "sl_pct": 0.5,
+          "tp": 4190.0,
+          "tp_pct": 1.2,
+          "rr": 2.47,
+          "distance": 3.86,
+          "bos_age": 4,
+          "ob_size": 0.47,
+          "score": 69.81
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "10:00",
