@@ -1,25 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-04 10:02:23",
-  "started_at": "2026-12-04 10:00:21",
-  "finished_at": "2026-12-04 10:02:23",
-  "duration_seconds": 122.8,
-  "duration_text": "2m 2s",
+  "generated_at": "2026-12-04 11:08:12",
+  "started_at": "2026-12-04 11:06:48",
+  "finished_at": "2026-12-04 11:08:12",
+  "duration_seconds": 84.4,
+  "duration_text": "1m 24s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "INDY.JK",
-      "price": 1700.0,
-      "spike_ratio": 0.17,
-      "hist_age": "+5",
-      "macd_hist": 37.45,
-      "value": "7.53B",
-      "ema20": 1697.85,
-      "ema20_break_age": "+1",
-      "quality": "HIGH"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
