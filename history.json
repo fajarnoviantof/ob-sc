@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 00:51:41",
+  "updated_at": "2026-12-05 02:00:16",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,67 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "17:00",
+      "cron": "5 10 * * 1-5",
+      "generated_at": "2026-12-05 02:00:16",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 2s",
+      "data": [
+        {
+          "ticker": "TINS.JK",
+          "price": 3270.0,
+          "spike_ratio": 0.83,
+          "hist_age": "+3",
+          "macd_hist": 37.48,
+          "value": "155.15B",
+          "ema20": 3268.5,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        },
+        {
+          "ticker": "ARCI.JK",
+          "price": 900.0,
+          "spike_ratio": 1.05,
+          "hist_age": "+5",
+          "macd_hist": 16.61,
+          "value": "54.45B",
+          "ema20": 881.12,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "17:00",
+      "cron": "5 10 * * 1-5",
+      "generated_at": "2026-12-05 01:59:13",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 44,
+      "duration_text": "2m 36s",
+      "data": [
+        {
+          "ticker": "TGUK.JK",
+          "ob_range": "83-75",
+          "sl": 74,
+          "sl_pct": 9.8,
+          "tp": 133.0,
+          "tp_pct": 60.2,
+          "rr": 6.13,
+          "distance": 4.82,
+          "bos_age": 9,
+          "ob_size": 9.2,
+          "score": 67.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "16:00",
