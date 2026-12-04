@@ -1,13 +1,36 @@
 {
   "status": "success",
-  "generated_at": "2026-12-04 23:57:18",
-  "started_at": "2026-12-04 23:55:40",
-  "finished_at": "2026-12-04 23:57:18",
-  "duration_seconds": 98.0,
-  "duration_text": "1m 38s",
+  "generated_at": "2026-12-05 00:51:40",
+  "started_at": "2026-12-05 00:50:39",
+  "finished_at": "2026-12-05 00:51:40",
+  "duration_seconds": 61.4,
+  "duration_text": "1m 1s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 2,
+  "data": [
+    {
+      "ticker": "TINS.JK",
+      "price": 3270.0,
+      "spike_ratio": 0.83,
+      "hist_age": "+3",
+      "macd_hist": 37.48,
+      "value": "155.15B",
+      "ema20": 3268.5,
+      "ema20_break_age": "+1",
+      "quality": "HIGH"
+    },
+    {
+      "ticker": "ARCI.JK",
+      "price": 900.0,
+      "spike_ratio": 1.05,
+      "hist_age": "+5",
+      "macd_hist": 16.61,
+      "value": "54.45B",
+      "ema20": 881.12,
+      "ema20_break_age": "+1",
+      "quality": "HIGH"
+    }
+  ]
 }
