@@ -1,13 +1,47 @@
 {
   "status": "success",
-  "generated_at": "2026-12-08 03:46:01",
-  "started_at": "2026-12-08 03:44:19",
-  "finished_at": "2026-12-08 03:46:01",
-  "duration_seconds": 102.3,
-  "duration_text": "1m 42s",
+  "generated_at": "2026-12-08 04:49:40",
+  "started_at": "2026-12-08 04:47:35",
+  "finished_at": "2026-12-08 04:49:40",
+  "duration_seconds": 125.6,
+  "duration_text": "2m 5s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 3,
+  "data": [
+    {
+      "ticker": "CFIN.JK",
+      "price": 378.0,
+      "spike_ratio": 23.45,
+      "hist_age": "+1",
+      "macd_hist": 2.8,
+      "value": "10.41B",
+      "ema20": 340.97,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    },
+    {
+      "ticker": "ASPI.JK",
+      "price": 850.0,
+      "spike_ratio": 6.13,
+      "hist_age": "+2",
+      "macd_hist": 11.5,
+      "value": "5.05B",
+      "ema20": 733.59,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    },
+    {
+      "ticker": "ADMR.JK",
+      "price": 1225.0,
+      "spike_ratio": 1.0,
+      "hist_age": "+5",
+      "macd_hist": 12.88,
+      "value": "32.33B",
+      "ema20": 1210.34,
+      "ema20_break_age": "+1",
+      "quality": "HIGH"
+    }
+  ]
 }
