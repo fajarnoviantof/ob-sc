@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 04:49:41",
+  "updated_at": "2026-12-08 05:43:26",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,104 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-08 05:43:26",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 31s",
+      "data": [
+        {
+          "ticker": "CFIN.JK",
+          "price": 378.0,
+          "spike_ratio": 23.45,
+          "hist_age": "+1",
+          "macd_hist": 2.8,
+          "value": "10.41B",
+          "ema20": 340.97,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "ASPI.JK",
+          "price": 850.0,
+          "spike_ratio": 6.13,
+          "hist_age": "+2",
+          "macd_hist": 11.5,
+          "value": "5.05B",
+          "ema20": 733.59,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "ADMR.JK",
+          "price": 1225.0,
+          "spike_ratio": 1.0,
+          "hist_age": "+5",
+          "macd_hist": 12.88,
+          "value": "32.33B",
+          "ema20": 1210.34,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-08 05:41:53",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 44,
+      "duration_text": "3m 28s",
+      "data": [
+        {
+          "ticker": "MTWI.JK",
+          "ob_range": "222-220",
+          "sl": 219,
+          "sl_pct": 0.9,
+          "tp": 248.0,
+          "tp_pct": 11.7,
+          "rr": 12.73,
+          "distance": 4.5,
+          "bos_age": 1,
+          "ob_size": 0.86,
+          "score": 92.72
+        },
+        {
+          "ticker": "LIVE.JK",
+          "ob_range": "103-99",
+          "sl": 98,
+          "sl_pct": 4.0,
+          "tp": 115.0,
+          "tp_pct": 11.7,
+          "rr": 2.94,
+          "distance": 3.88,
+          "bos_age": 1,
+          "ob_size": 3.74,
+          "score": 87.42
+        },
+        {
+          "ticker": "PIPA.JK",
+          "ob_range": "82-78",
+          "sl": 77,
+          "sl_pct": 5.0,
+          "tp": 98.0,
+          "tp_pct": 19.5,
+          "rr": 3.92,
+          "distance": 4.88,
+          "bos_age": 2,
+          "ob_size": 4.65,
+          "score": 83.49
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "15:00",
