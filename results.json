@@ -1,27 +1,53 @@
 {
   "status": "success",
-  "generated_at": "2026-12-08 06:48:33",
-  "started_at": "2026-12-08 06:45:48",
-  "finished_at": "2026-12-08 06:48:33",
-  "duration_seconds": 165.7,
-  "duration_text": "2m 45s",
+  "generated_at": "2026-12-08 19:59:48",
+  "started_at": "2026-12-08 19:55:08",
+  "finished_at": "2026-12-08 19:59:48",
+  "duration_seconds": 279.6,
+  "duration_text": "4m 39s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 44,
-  "candidates": 3,
+  "candidates": 4,
   "data": [
     {
-      "ticker": "MTWI.JK",
-      "ob_range": "222-220",
-      "sl": 219,
-      "sl_pct": 0.9,
-      "tp": 248.0,
-      "tp_pct": 11.7,
-      "rr": 12.73,
-      "distance": 4.5,
+      "ticker": "ARTA.JK",
+      "ob_range": "2300-2290",
+      "sl": 2289,
+      "sl_pct": 0.4,
+      "tp": 2500.0,
+      "tp_pct": 8.7,
+      "rr": 19.77,
+      "distance": 4.78,
+      "bos_age": 3,
+      "ob_size": 0.41,
+      "score": 91.37
+    },
+    {
+      "ticker": "BOBA.JK",
+      "ob_range": "168-162",
+      "sl": 161,
+      "sl_pct": 3.6,
+      "tp": 185.0,
+      "tp_pct": 10.1,
+      "rr": 2.78,
+      "distance": 1.19,
       "bos_age": 1,
-      "ob_size": 0.86,
-      "score": 92.72
+      "ob_size": 3.53,
+      "score": 90.64
+    },
+    {
+      "ticker": "NATO.JK",
+      "ob_range": "925-915",
+      "sl": 914,
+      "sl_pct": 1.1,
+      "tp": 990.0,
+      "tp_pct": 7.0,
+      "rr": 6.39,
+      "distance": 4.86,
+      "bos_age": 1,
+      "ob_size": 1.03,
+      "score": 88.1
     },
     {
       "ticker": "LIVE.JK",
@@ -31,23 +57,10 @@
       "tp": 115.0,
       "tp_pct": 11.7,
       "rr": 2.94,
-      "distance": 3.88,
-      "bos_age": 1,
-      "ob_size": 3.74,
-      "score": 87.42
-    },
-    {
-      "ticker": "PIPA.JK",
-      "ob_range": "82-78",
-      "sl": 77,
-      "sl_pct": 5.0,
-      "tp": 98.0,
-      "tp_pct": 19.5,
-      "rr": 3.92,
-      "distance": 4.88,
+      "distance": 2.91,
       "bos_age": 2,
-      "ob_size": 4.65,
-      "score": 83.49
+      "ob_size": 3.77,
+      "score": 87.36
     }
   ]
 }
