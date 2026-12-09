@@ -1,13 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-09 23:20:48",
-  "started_at": "2026-12-09 23:19:42",
-  "finished_at": "2026-12-09 23:20:48",
-  "duration_seconds": 66.4,
-  "duration_text": "1m 6s",
+  "generated_at": "2026-12-10 00:52:00",
+  "started_at": "2026-12-10 00:50:51",
+  "finished_at": "2026-12-10 00:52:00",
+  "duration_seconds": 69.3,
+  "duration_text": "1m 9s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 1,
+  "data": [
+    {
+      "ticker": "PART.JK",
+      "price": 87.0,
+      "spike_ratio": 2.11,
+      "hist_age": "+6",
+      "macd_hist": 1.27,
+      "value": "6.27B",
+      "ema20": 85.88,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    }
+  ]
 }

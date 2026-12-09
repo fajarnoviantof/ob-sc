@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "generated_at": "2026-12-09 23:19:41",
-  "started_at": "2026-12-09 23:16:27",
-  "finished_at": "2026-12-09 23:19:41",
-  "duration_seconds": 194.2,
-  "duration_text": "3m 14s",
+  "generated_at": "2026-12-10 00:50:50",
+  "started_at": "2026-12-10 00:48:05",
+  "finished_at": "2026-12-10 00:50:50",
+  "duration_seconds": 165.4,
+  "duration_text": "2m 45s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
-  "candidates": 5,
+  "candidates": 4,
   "data": [
     {
       "ticker": "ARTA.JK",
@@ -18,23 +18,23 @@
       "tp": 2500.0,
       "tp_pct": 8.7,
       "rr": 19.77,
-      "distance": 3.91,
-      "bos_age": 4,
-      "ob_size": 0.42,
-      "score": 91.23
+      "distance": 4.78,
+      "bos_age": 3,
+      "ob_size": 0.41,
+      "score": 91.37
     },
     {
-      "ticker": "ADRO.JK",
-      "ob_range": "2370-2320",
-      "sl": 2319,
-      "sl_pct": 2.1,
-      "tp": 2630.0,
-      "tp_pct": 11.0,
-      "rr": 5.1,
-      "distance": 1.69,
-      "bos_age": 6,
-      "ob_size": 2.07,
-      "score": 88.09
+      "ticker": "BOBA.JK",
+      "ob_range": "168-162",
+      "sl": 161,
+      "sl_pct": 3.6,
+      "tp": 185.0,
+      "tp_pct": 10.1,
+      "rr": 2.78,
+      "distance": 1.19,
+      "bos_age": 1,
+      "ob_size": 3.53,
+      "score": 90.64
     },
     {
       "ticker": "NATO.JK",
@@ -45,35 +45,22 @@
       "tp_pct": 7.0,
       "rr": 6.39,
       "distance": 4.86,
-      "bos_age": 2,
+      "bos_age": 1,
       "ob_size": 1.03,
-      "score": 87.1
+      "score": 88.1
     },
     {
-      "ticker": "PIPA.JK",
-      "ob_range": "82-78",
-      "sl": 77,
-      "sl_pct": 5.0,
-      "tp": 98.0,
-      "tp_pct": 19.5,
-      "rr": 3.92,
-      "distance": 3.66,
-      "bos_age": 4,
-      "ob_size": 4.71,
-      "score": 82.65
-    },
-    {
-      "ticker": "SMSM.JK",
-      "ob_range": "1630-1600",
-      "sl": 1599,
-      "sl_pct": 1.9,
-      "tp": 1720.0,
-      "tp_pct": 5.5,
+      "ticker": "LIVE.JK",
+      "ob_range": "103-99",
+      "sl": 98,
+      "sl_pct": 4.0,
+      "tp": 115.0,
+      "tp_pct": 11.7,
       "rr": 2.94,
-      "distance": 1.84,
-      "bos_age": 8,
-      "ob_size": 1.81,
-      "score": 78.03
+      "distance": 2.91,
+      "bos_age": 2,
+      "ob_size": 3.77,
+      "score": 87.36
     }
   ]
 }
