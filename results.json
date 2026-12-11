@@ -1,28 +1,15 @@
 {
   "status": "success",
-  "generated_at": "2026-12-11 09:29:49",
-  "started_at": "2026-12-11 09:25:51",
-  "finished_at": "2026-12-11 09:29:49",
-  "duration_seconds": 237.9,
-  "duration_text": "3m 57s",
+  "generated_at": "2026-12-11 10:19:52",
+  "started_at": "2026-12-11 10:17:08",
+  "finished_at": "2026-12-11 10:19:52",
+  "duration_seconds": 163.9,
+  "duration_text": "2m 43s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
   "candidates": 4,
   "data": [
-    {
-      "ticker": "BNLI.JK",
-      "ob_range": "1400-1330",
-      "sl": 1328,
-      "sl_pct": 5.1,
-      "tp": 1750.0,
-      "tp_pct": 25.0,
-      "rr": 4.9,
-      "distance": 3.93,
-      "bos_age": 7,
-      "ob_size": 4.81,
-      "score": 79.16
-    },
     {
       "ticker": "ABMM.JK",
       "ob_range": "2760-2720",
@@ -31,10 +18,23 @@
       "tp": 2920.0,
       "tp_pct": 5.8,
       "rr": 3.92,
-      "distance": 2.17,
+      "distance": 1.81,
       "bos_age": 9,
       "ob_size": 1.42,
-      "score": 78.33
+      "score": 78.69
+    },
+    {
+      "ticker": "BUMI.JK",
+      "ob_range": "135-129",
+      "sl": 128,
+      "sl_pct": 4.5,
+      "tp": 155.0,
+      "tp_pct": 14.8,
+      "rr": 3.27,
+      "distance": 4.44,
+      "bos_age": 10,
+      "ob_size": 4.26,
+      "score": 76.77
     },
     {
       "ticker": "SMSM.JK",
@@ -57,10 +57,10 @@
       "tp": 183.0,
       "tp_pct": 72.6,
       "rr": 7.55,
-      "distance": 3.77,
+      "distance": 2.83,
       "bos_age": 10,
-      "ob_size": 9.09,
-      "score": 67.52
+      "ob_size": 9.17,
+      "score": 68.38
     }
   ]
 }

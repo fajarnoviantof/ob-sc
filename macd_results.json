@@ -1,13 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-11 09:32:09",
-  "started_at": "2026-12-11 09:29:49",
-  "finished_at": "2026-12-11 09:32:09",
-  "duration_seconds": 140.1,
-  "duration_text": "2m 20s",
+  "generated_at": "2026-12-11 10:21:12",
+  "started_at": "2026-12-11 10:19:53",
+  "finished_at": "2026-12-11 10:21:12",
+  "duration_seconds": 79.4,
+  "duration_text": "1m 19s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 1,
+  "data": [
+    {
+      "ticker": "GRIA.JK",
+      "price": 139.0,
+      "spike_ratio": 17.32,
+      "hist_age": "+1",
+      "macd_hist": 1.42,
+      "value": "10.85B",
+      "ema20": 123.21,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    }
+  ]
 }
