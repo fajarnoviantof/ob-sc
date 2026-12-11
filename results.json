@@ -1,15 +1,28 @@
 {
   "status": "success",
-  "generated_at": "2026-12-11 08:29:04",
-  "started_at": "2026-12-11 08:25:43",
-  "finished_at": "2026-12-11 08:29:04",
-  "duration_seconds": 201.6,
-  "duration_text": "3m 21s",
+  "generated_at": "2026-12-11 09:29:49",
+  "started_at": "2026-12-11 09:25:51",
+  "finished_at": "2026-12-11 09:29:49",
+  "duration_seconds": 237.9,
+  "duration_text": "3m 57s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
-  "candidates": 3,
+  "candidates": 4,
   "data": [
+    {
+      "ticker": "BNLI.JK",
+      "ob_range": "1400-1330",
+      "sl": 1328,
+      "sl_pct": 5.1,
+      "tp": 1750.0,
+      "tp_pct": 25.0,
+      "rr": 4.9,
+      "distance": 3.93,
+      "bos_age": 7,
+      "ob_size": 4.81,
+      "score": 79.16
+    },
     {
       "ticker": "ABMM.JK",
       "ob_range": "2760-2720",
@@ -19,9 +32,9 @@
       "tp_pct": 5.8,
       "rr": 3.92,
       "distance": 2.17,
-      "bos_age": 8,
+      "bos_age": 9,
       "ob_size": 1.42,
-      "score": 79.33
+      "score": 78.33
     },
     {
       "ticker": "SMSM.JK",
@@ -32,9 +45,9 @@
       "tp_pct": 5.5,
       "rr": 2.94,
       "distance": 2.15,
-      "bos_age": 9,
+      "bos_age": 10,
       "ob_size": 1.8,
-      "score": 76.73
+      "score": 75.73
     },
     {
       "ticker": "PSDN.JK",
@@ -44,10 +57,10 @@
       "tp": 183.0,
       "tp_pct": 72.6,
       "rr": 7.55,
-      "distance": 4.72,
-      "bos_age": 9,
-      "ob_size": 9.01,
-      "score": 67.65
+      "distance": 3.77,
+      "bos_age": 10,
+      "ob_size": 9.09,
+      "score": 67.52
     }
   ]
 }
