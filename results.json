@@ -1,15 +1,54 @@
 {
   "status": "success",
-  "generated_at": "2026-12-12 03:44:35",
-  "started_at": "2026-12-12 03:41:37",
-  "finished_at": "2026-12-12 03:44:35",
-  "duration_seconds": 177.6,
-  "duration_text": "2m 57s",
+  "generated_at": "2026-12-12 06:18:24",
+  "started_at": "2026-12-12 06:15:34",
+  "finished_at": "2026-12-12 06:18:24",
+  "duration_seconds": 170.2,
+  "duration_text": "2m 50s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
-  "candidates": 3,
+  "candidates": 5,
   "data": [
+    {
+      "ticker": "HEAL.JK",
+      "ob_range": "464-446",
+      "sl": 445,
+      "sl_pct": 4.0,
+      "tp": 525.0,
+      "tp_pct": 13.2,
+      "rr": 3.32,
+      "distance": 4.31,
+      "bos_age": 1,
+      "ob_size": 3.72,
+      "score": 87.01
+    },
+    {
+      "ticker": "BUMI.JK",
+      "ob_range": "135-129",
+      "sl": 128,
+      "sl_pct": 4.5,
+      "tp": 155.0,
+      "tp_pct": 14.8,
+      "rr": 3.27,
+      "distance": 2.96,
+      "bos_age": 10,
+      "ob_size": 4.32,
+      "score": 78.19
+    },
+    {
+      "ticker": "BNLI.JK",
+      "ob_range": "1400-1330",
+      "sl": 1328,
+      "sl_pct": 5.1,
+      "tp": 1750.0,
+      "tp_pct": 25.0,
+      "rr": 4.9,
+      "distance": 5.0,
+      "bos_age": 7,
+      "ob_size": 4.76,
+      "score": 78.14
+    },
     {
       "ticker": "ABMM.JK",
       "ob_range": "2760-2720",
@@ -18,10 +57,10 @@
       "tp": 2920.0,
       "tp_pct": 5.8,
       "rr": 3.92,
-      "distance": 2.17,
-      "bos_age": 8,
-      "ob_size": 1.42,
-      "score": 79.33
+      "distance": 2.54,
+      "bos_age": 9,
+      "ob_size": 1.41,
+      "score": 77.97
     },
     {
       "ticker": "SMSM.JK",
@@ -31,23 +70,10 @@
       "tp": 1720.0,
       "tp_pct": 5.5,
       "rr": 2.94,
-      "distance": 2.15,
-      "bos_age": 9,
-      "ob_size": 1.8,
-      "score": 76.73
-    },
-    {
-      "ticker": "PSDN.JK",
-      "ob_range": "106-96",
-      "sl": 95,
-      "sl_pct": 9.6,
-      "tp": 183.0,
-      "tp_pct": 72.6,
-      "rr": 7.55,
-      "distance": 4.72,
-      "bos_age": 9,
-      "ob_size": 9.01,
-      "score": 67.65
+      "distance": 2.76,
+      "bos_age": 10,
+      "ob_size": 1.79,
+      "score": 75.13
     }
   ]
 }

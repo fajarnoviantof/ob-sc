@@ -1,25 +1,36 @@
 {
   "status": "success",
-  "generated_at": "2026-12-12 03:45:41",
-  "started_at": "2026-12-12 03:44:36",
-  "finished_at": "2026-12-12 03:45:41",
-  "duration_seconds": 65.4,
-  "duration_text": "1m 5s",
+  "generated_at": "2026-12-12 06:19:50",
+  "started_at": "2026-12-12 06:18:25",
+  "finished_at": "2026-12-12 06:19:50",
+  "duration_seconds": 84.7,
+  "duration_text": "1m 24s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
+  "candidates": 2,
   "data": [
     {
-      "ticker": "HEAL.JK",
-      "price": 498.0,
-      "spike_ratio": 8.74,
+      "ticker": "CYBR.JK",
+      "price": 360.0,
+      "spike_ratio": 2.68,
       "hist_age": "+1",
-      "macd_hist": 1.54,
-      "value": "38.38B",
-      "ema20": 479.94,
+      "macd_hist": 1.04,
+      "value": "10.04B",
+      "ema20": 354.51,
       "ema20_break_age": "+1",
-      "quality": "LOW"
+      "quality": "MED"
+    },
+    {
+      "ticker": "GRIA.JK",
+      "price": 151.0,
+      "spike_ratio": 25.02,
+      "hist_age": "+1",
+      "macd_hist": 2.19,
+      "value": "22.83B",
+      "ema20": 124.35,
+      "ema20_break_age": "+1",
+      "quality": "MED"
     }
   ]
 }
