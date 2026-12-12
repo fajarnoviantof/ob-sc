@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 08:28:50",
+  "updated_at": "2026-12-12 09:23:09",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,119 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-12 09:23:09",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 32s",
+      "data": [
+        {
+          "ticker": "CYBR.JK",
+          "price": 360.0,
+          "spike_ratio": 2.68,
+          "hist_age": "+1",
+          "macd_hist": 1.04,
+          "value": "10.04B",
+          "ema20": 354.51,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "GRIA.JK",
+          "price": 151.0,
+          "spike_ratio": 25.02,
+          "hist_age": "+1",
+          "macd_hist": 2.19,
+          "value": "22.83B",
+          "ema20": 124.35,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-12 09:21:36",
+      "candidates": 5,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 45,
+      "duration_text": "3m 59s",
+      "data": [
+        {
+          "ticker": "HEAL.JK",
+          "ob_range": "464-446",
+          "sl": 445,
+          "sl_pct": 4.0,
+          "tp": 525.0,
+          "tp_pct": 13.2,
+          "rr": 3.32,
+          "distance": 4.31,
+          "bos_age": 1,
+          "ob_size": 3.72,
+          "score": 87.01
+        },
+        {
+          "ticker": "BUMI.JK",
+          "ob_range": "135-129",
+          "sl": 128,
+          "sl_pct": 4.5,
+          "tp": 155.0,
+          "tp_pct": 14.8,
+          "rr": 3.27,
+          "distance": 2.96,
+          "bos_age": 10,
+          "ob_size": 4.32,
+          "score": 78.19
+        },
+        {
+          "ticker": "BNLI.JK",
+          "ob_range": "1400-1330",
+          "sl": 1328,
+          "sl_pct": 5.1,
+          "tp": 1750.0,
+          "tp_pct": 25.0,
+          "rr": 4.9,
+          "distance": 5.0,
+          "bos_age": 7,
+          "ob_size": 4.76,
+          "score": 78.14
+        },
+        {
+          "ticker": "ABMM.JK",
+          "ob_range": "2760-2720",
+          "sl": 2719,
+          "sl_pct": 1.5,
+          "tp": 2920.0,
+          "tp_pct": 5.8,
+          "rr": 3.92,
+          "distance": 2.54,
+          "bos_age": 9,
+          "ob_size": 1.41,
+          "score": 77.97
+        },
+        {
+          "ticker": "SMSM.JK",
+          "ob_range": "1630-1600",
+          "sl": 1599,
+          "sl_pct": 1.9,
+          "tp": 1720.0,
+          "tp_pct": 5.5,
+          "rr": 2.94,
+          "distance": 2.76,
+          "bos_age": 10,
+          "ob_size": 1.79,
+          "score": 75.13
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "15:00",
