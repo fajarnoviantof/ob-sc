@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:26:06",
+  "updated_at": "2026-12-15 10:31:32",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,57 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "14:00",
+      "cron": "5 7 * * 1-5",
+      "generated_at": "2026-12-15 10:31:32",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "2m 27s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "14:00",
+      "cron": "5 7 * * 1-5",
+      "generated_at": "2026-12-15 10:29:04",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 45,
+      "duration_text": "4m 37s",
+      "data": [
+        {
+          "ticker": "CITA.JK",
+          "ob_range": "2780-2750",
+          "sl": 2749,
+          "sl_pct": 1.1,
+          "tp": 2980.0,
+          "tp_pct": 7.2,
+          "rr": 6.54,
+          "distance": 3.24,
+          "bos_age": 2,
+          "ob_size": 1.05,
+          "score": 89.18
+        },
+        {
+          "ticker": "BAIK.JK",
+          "ob_range": "184-180",
+          "sl": 179,
+          "sl_pct": 2.2,
+          "tp": 236.0,
+          "tp_pct": 28.3,
+          "rr": 12.73,
+          "distance": 4.89,
+          "bos_age": 8,
+          "ob_size": 2.07,
+          "score": 82.82
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "13:00",
