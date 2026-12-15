@@ -1,14 +1,14 @@
 {
   "status": "success",
-  "generated_at": "2026-12-15 10:29:04",
-  "started_at": "2026-12-15 10:24:27",
-  "finished_at": "2026-12-15 10:29:04",
-  "duration_seconds": 277.0,
-  "duration_text": "4m 37s",
+  "generated_at": "2026-12-15 11:58:47",
+  "started_at": "2026-12-15 11:55:25",
+  "finished_at": "2026-12-15 11:58:47",
+  "duration_seconds": 202.1,
+  "duration_text": "3m 22s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
-  "candidates": 2,
+  "candidates": 1,
   "data": [
     {
       "ticker": "CITA.JK",
@@ -18,23 +18,10 @@
       "tp": 2980.0,
       "tp_pct": 7.2,
       "rr": 6.54,
-      "distance": 3.24,
+      "distance": 3.6,
       "bos_age": 2,
-      "ob_size": 1.05,
-      "score": 89.18
-    },
-    {
-      "ticker": "BAIK.JK",
-      "ob_range": "184-180",
-      "sl": 179,
-      "sl_pct": 2.2,
-      "tp": 236.0,
-      "tp_pct": 28.3,
-      "rr": 12.73,
-      "distance": 4.89,
-      "bos_age": 8,
-      "ob_size": 2.07,
-      "score": 82.82
+      "ob_size": 1.04,
+      "score": 88.83
     }
   ]
 }

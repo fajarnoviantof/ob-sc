@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 10:31:32",
+  "updated_at": "2026-12-15 12:00:12",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,44 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "15:00",
+      "cron": "5 8 * * 1-5",
+      "generated_at": "2026-12-15 12:00:12",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 24s",
+      "data": []
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "15:00",
+      "cron": "5 8 * * 1-5",
+      "generated_at": "2026-12-15 11:58:47",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 45,
+      "duration_text": "3m 22s",
+      "data": [
+        {
+          "ticker": "CITA.JK",
+          "ob_range": "2780-2750",
+          "sl": 2749,
+          "sl_pct": 1.1,
+          "tp": 2980.0,
+          "tp_pct": 7.2,
+          "rr": 6.54,
+          "distance": 3.6,
+          "bos_age": 2,
+          "ob_size": 1.04,
+          "score": 88.83
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "14:00",
