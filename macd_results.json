@@ -1,36 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-16 04:27:55",
-  "started_at": "2026-12-16 04:25:23",
-  "finished_at": "2026-12-16 04:27:55",
-  "duration_seconds": 152.1,
-  "duration_text": "2m 32s",
+  "generated_at": "2026-12-16 05:59:03",
+  "started_at": "2026-12-16 05:57:08",
+  "finished_at": "2026-12-16 05:59:03",
+  "duration_seconds": 114.6,
+  "duration_text": "1m 54s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 2,
-  "data": [
-    {
-      "ticker": "AMRT.JK",
-      "price": 1050.0,
-      "spike_ratio": 0.57,
-      "hist_age": "+1",
-      "macd_hist": 0.62,
-      "value": "8.62B",
-      "ema20": 1042.57,
-      "ema20_break_age": "+1",
-      "quality": "MED"
-    },
-    {
-      "ticker": "BAJA.JK",
-      "price": 185.0,
-      "spike_ratio": 4.97,
-      "hist_age": "+1",
-      "macd_hist": 0.83,
-      "value": "12.01B",
-      "ema20": 182.9,
-      "ema20_break_age": "+1",
-      "quality": "LOW"
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
