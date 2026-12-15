@@ -1,15 +1,41 @@
 {
   "status": "success",
-  "generated_at": "2026-12-15 03:44:21",
-  "started_at": "2026-12-15 03:39:58",
-  "finished_at": "2026-12-15 03:44:21",
-  "duration_seconds": 262.3,
-  "duration_text": "4m 22s",
+  "generated_at": "2026-12-15 08:24:59",
+  "started_at": "2026-12-15 08:22:23",
+  "finished_at": "2026-12-15 08:24:59",
+  "duration_seconds": 156.5,
+  "duration_text": "2m 36s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 45,
-  "candidates": 5,
+  "candidates": 6,
   "data": [
+    {
+      "ticker": "PGUN.JK",
+      "ob_range": "8175-7950",
+      "sl": 7945,
+      "sl_pct": 2.8,
+      "tp": 9850.0,
+      "tp_pct": 20.5,
+      "rr": 7.29,
+      "distance": 0.92,
+      "bos_age": 1,
+      "ob_size": 2.73,
+      "score": 92.54
+    },
+    {
+      "ticker": "CITA.JK",
+      "ob_range": "2780-2750",
+      "sl": 2749,
+      "sl_pct": 1.1,
+      "tp": 2980.0,
+      "tp_pct": 7.2,
+      "rr": 6.54,
+      "distance": 4.68,
+      "bos_age": 1,
+      "ob_size": 1.03,
+      "score": 88.76
+    },
     {
       "ticker": "HEAL.JK",
       "ob_range": "464-446",
@@ -18,23 +44,23 @@
       "tp": 525.0,
       "tp_pct": 13.2,
       "rr": 3.32,
-      "distance": 4.31,
-      "bos_age": 1,
-      "ob_size": 3.72,
-      "score": 87.01
+      "distance": 3.88,
+      "bos_age": 2,
+      "ob_size": 3.73,
+      "score": 86.43
     },
     {
-      "ticker": "BUMI.JK",
-      "ob_range": "135-129",
-      "sl": 128,
-      "sl_pct": 4.5,
-      "tp": 155.0,
-      "tp_pct": 14.8,
-      "rr": 3.27,
-      "distance": 2.96,
-      "bos_age": 10,
-      "ob_size": 4.32,
-      "score": 78.19
+      "ticker": "PRDL.JK",
+      "ob_range": "105-101",
+      "sl": 100,
+      "sl_pct": 3.9,
+      "tp": 158.0,
+      "tp_pct": 50.5,
+      "rr": 12.98,
+      "distance": 4.76,
+      "bos_age": 8,
+      "ob_size": 3.64,
+      "score": 79.71
     },
     {
       "ticker": "BNLI.JK",
@@ -44,10 +70,10 @@
       "tp": 1750.0,
       "tp_pct": 25.0,
       "rr": 4.9,
-      "distance": 5.0,
-      "bos_age": 7,
-      "ob_size": 4.76,
-      "score": 78.14
+      "distance": 3.57,
+      "bos_age": 8,
+      "ob_size": 4.83,
+      "score": 78.5
     },
     {
       "ticker": "ABMM.JK",
@@ -57,23 +83,10 @@
       "tp": 2920.0,
       "tp_pct": 5.8,
       "rr": 3.92,
-      "distance": 2.54,
-      "bos_age": 9,
-      "ob_size": 1.41,
-      "score": 77.97
-    },
-    {
-      "ticker": "SMSM.JK",
-      "ob_range": "1630-1600",
-      "sl": 1599,
-      "sl_pct": 1.9,
-      "tp": 1720.0,
-      "tp_pct": 5.5,
-      "rr": 2.94,
-      "distance": 2.76,
+      "distance": 2.17,
       "bos_age": 10,
-      "ob_size": 1.79,
-      "score": 75.13
+      "ob_size": 1.42,
+      "score": 77.33
     }
   ]
 }
