@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 21:12:51",
+  "updated_at": "2026-12-16 22:21:07",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,56 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-16 22:21:07",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 35s",
+      "data": [
+        {
+          "ticker": "FILM.JK",
+          "price": 286.0,
+          "spike_ratio": 4.62,
+          "hist_age": "+2",
+          "macd_hist": 6.0,
+          "value": "27.00B",
+          "ema20": 259.93,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-16 22:19:31",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "3m 26s",
+      "data": [
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 1010.0,
+          "tp_pct": 9.2,
+          "rr": 8.35,
+          "distance": 2.7,
+          "bos_age": 7,
+          "ob_size": 1.05,
+          "score": 88.15
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "10:00",
@@ -331,57 +381,6 @@
           "bos_age": 9,
           "ob_size": 2.13,
           "score": 84.48
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-12-16 07:15:25",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 1s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-12-16 07:14:23",
-      "candidates": 2,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 46,
-      "duration_text": "2m 36s",
-      "data": [
-        {
-          "ticker": "CITA.JK",
-          "ob_range": "2780-2750",
-          "sl": 2749,
-          "sl_pct": 1.1,
-          "tp": 2980.0,
-          "tp_pct": 7.2,
-          "rr": 6.54,
-          "distance": 3.24,
-          "bos_age": 2,
-          "ob_size": 1.05,
-          "score": 89.18
-        },
-        {
-          "ticker": "BAIK.JK",
-          "ob_range": "184-180",
-          "sl": 179,
-          "sl_pct": 2.2,
-          "tp": 236.0,
-          "tp_pct": 28.3,
-          "rr": 12.73,
-          "distance": 4.35,
-          "bos_age": 8,
-          "ob_size": 2.08,
-          "score": 83.35
         }
       ]
     },
