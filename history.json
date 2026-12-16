@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:43:43",
+  "updated_at": "2026-12-16 11:18:39",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,42 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-16 11:18:39",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 49s",
+      "data": [
+        {
+          "ticker": "FILM.JK",
+          "price": 282.0,
+          "spike_ratio": 4.29,
+          "hist_age": "+2",
+          "macd_hist": 5.75,
+          "value": "19.04B",
+          "ema20": 259.55,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "16:00",
+      "cron": "5 9 * * 1-5",
+      "generated_at": "2026-12-16 11:16:49",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "4m 29s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "15:00",
