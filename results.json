@@ -1,40 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-16 09:55:13",
-  "started_at": "2026-12-16 09:52:24",
-  "finished_at": "2026-12-16 09:55:13",
-  "duration_seconds": 169.3,
-  "duration_text": "2m 49s",
+  "generated_at": "2026-12-16 10:42:14",
+  "started_at": "2026-12-16 10:38:39",
+  "finished_at": "2026-12-16 10:42:14",
+  "duration_seconds": 215.7,
+  "duration_text": "3m 35s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 46,
-  "candidates": 2,
-  "data": [
-    {
-      "ticker": "NATO.JK",
-      "ob_range": "925-915",
-      "sl": 914,
-      "sl_pct": 1.1,
-      "tp": 1010.0,
-      "tp_pct": 9.2,
-      "rr": 8.35,
-      "distance": 2.7,
-      "bos_age": 7,
-      "ob_size": 1.05,
-      "score": 88.15
-    },
-    {
-      "ticker": "BAIK.JK",
-      "ob_range": "184-180",
-      "sl": 179,
-      "sl_pct": 2.2,
-      "tp": 236.0,
-      "tp_pct": 28.3,
-      "rr": 12.73,
-      "distance": 4.35,
-      "bos_age": 9,
-      "ob_size": 2.08,
-      "score": 82.35
-    }
-  ]
+  "candidates": 0,
+  "data": []
 }
