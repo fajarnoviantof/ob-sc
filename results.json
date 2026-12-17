@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "generated_at": "2026-12-17 15:11:49",
-  "started_at": "2026-12-17 15:09:36",
-  "finished_at": "2026-12-17 15:11:49",
-  "duration_seconds": 132.5,
-  "duration_text": "2m 12s",
+  "generated_at": "2026-12-17 16:35:21",
+  "started_at": "2026-12-17 16:30:37",
+  "finished_at": "2026-12-17 16:35:21",
+  "duration_seconds": 283.9,
+  "duration_text": "4m 43s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 46,
@@ -18,10 +18,10 @@
       "tp": 1010.0,
       "tp_pct": 9.2,
       "rr": 8.35,
-      "distance": 4.32,
+      "distance": 3.78,
       "bos_age": 8,
       "ob_size": 1.04,
-      "score": 85.54
+      "score": 86.08
     }
   ]
 }
