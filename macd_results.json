@@ -1,13 +1,25 @@
 {
   "status": "success",
-  "generated_at": "2026-12-17 02:57:32",
-  "started_at": "2026-12-17 02:56:01",
-  "finished_at": "2026-12-17 02:57:32",
-  "duration_seconds": 91.1,
-  "duration_text": "1m 31s",
+  "generated_at": "2026-12-17 15:12:47",
+  "started_at": "2026-12-17 15:11:49",
+  "finished_at": "2026-12-17 15:12:47",
+  "duration_seconds": 58.5,
+  "duration_text": "0m 58s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 0,
-  "data": []
+  "candidates": 1,
+  "data": [
+    {
+      "ticker": "CYBR.JK",
+      "price": 354.0,
+      "spike_ratio": 1.05,
+      "hist_age": "+5",
+      "macd_hist": 1.66,
+      "value": "13.84B",
+      "ema20": 352.58,
+      "ema20_break_age": "+1",
+      "quality": "MED"
+    }
+  ]
 }

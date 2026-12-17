@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 02:57:32",
+  "updated_at": "2026-12-17 15:12:48",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,56 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "09:00",
+      "cron": "5 2 * * 1-5",
+      "generated_at": "2026-12-17 15:12:47",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "0m 58s",
+      "data": [
+        {
+          "ticker": "CYBR.JK",
+          "price": 354.0,
+          "spike_ratio": 1.05,
+          "hist_age": "+5",
+          "macd_hist": 1.66,
+          "value": "13.84B",
+          "ema20": 352.58,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "09:00",
+      "cron": "5 2 * * 1-5",
+      "generated_at": "2026-12-17 15:11:49",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "2m 12s",
+      "data": [
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 1010.0,
+          "tp_pct": 9.2,
+          "rr": 8.35,
+          "distance": 4.32,
+          "bos_age": 8,
+          "ob_size": 1.04,
+          "score": 85.54
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "17:00",
