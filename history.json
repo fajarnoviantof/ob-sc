@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 17:58:53",
+  "updated_at": "2026-12-17 19:55:43",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,56 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-17 19:55:43",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 31s",
+      "data": [
+        {
+          "ticker": "CYBR.JK",
+          "price": 358.0,
+          "spike_ratio": 1.48,
+          "hist_age": "+5",
+          "macd_hist": 1.92,
+          "value": "17.47B",
+          "ema20": 352.96,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-17 19:54:11",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 46,
+      "duration_text": "3m 27s",
+      "data": [
+        {
+          "ticker": "NATO.JK",
+          "ob_range": "925-915",
+          "sl": 914,
+          "sl_pct": 1.1,
+          "tp": 1010.0,
+          "tp_pct": 9.2,
+          "rr": 8.35,
+          "distance": 3.78,
+          "bos_age": 8,
+          "ob_size": 1.04,
+          "score": 86.08
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
@@ -332,57 +382,6 @@
       "slot": "14:00",
       "cron": "5 7 * * 1-5",
       "generated_at": "2026-12-17 00:54:52",
-      "candidates": 2,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 46,
-      "duration_text": "3m 4s",
-      "data": [
-        {
-          "ticker": "CITA.JK",
-          "ob_range": "2780-2750",
-          "sl": 2749,
-          "sl_pct": 1.1,
-          "tp": 2980.0,
-          "tp_pct": 7.2,
-          "rr": 6.54,
-          "distance": 3.24,
-          "bos_age": 2,
-          "ob_size": 1.05,
-          "score": 89.18
-        },
-        {
-          "ticker": "BAIK.JK",
-          "ob_range": "184-180",
-          "sl": 179,
-          "sl_pct": 2.2,
-          "tp": 236.0,
-          "tp_pct": 28.3,
-          "rr": 12.73,
-          "distance": 4.35,
-          "bos_age": 8,
-          "ob_size": 2.08,
-          "score": 83.35
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-12-17 00:06:26",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 36s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "13:00",
-      "cron": "5 6 * * 1-5",
-      "generated_at": "2026-12-17 00:04:49",
       "candidates": 2,
       "total_tickers": 962,
       "processed": 962,
@@ -13435,122 +13434,6 @@
       "processed": 962,
       "errors": 41,
       "duration_text": "3m 25s",
-      "data": [
-        {
-          "ticker": "IFII.JK",
-          "ob_range": "195-191",
-          "sl": 190,
-          "sl_pct": 2.1,
-          "tp": 206.0,
-          "tp_pct": 5.6,
-          "rr": 2.7,
-          "distance": 3.59,
-          "bos_age": 5,
-          "ob_size": 1.98,
-          "score": 79.26
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-16 19:44:22",
-      "candidates": 7,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 43s",
-      "data": [
-        {
-          "ticker": "CTRA.JK",
-          "price": 535.0,
-          "spike_ratio": 1.45,
-          "hist_age": "+1",
-          "macd_hist": 0.67,
-          "value": "10.66B",
-          "ema20": 527.7,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "WBSA.JK",
-          "price": 418.0,
-          "spike_ratio": 2.55,
-          "hist_age": "+1",
-          "macd_hist": 4.45,
-          "value": "6.22B",
-          "ema20": 416.97,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        },
-        {
-          "ticker": "MSTI.JK",
-          "price": 1175.0,
-          "spike_ratio": 1.71,
-          "hist_age": "+2",
-          "macd_hist": 6.08,
-          "value": "5.64B",
-          "ema20": 1165.97,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        },
-        {
-          "ticker": "CLEO.JK",
-          "price": 388.0,
-          "spike_ratio": 1.99,
-          "hist_age": "+2",
-          "macd_hist": 1.74,
-          "value": "7.60B",
-          "ema20": 380.88,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        },
-        {
-          "ticker": "OPMS.JK",
-          "price": 79.0,
-          "spike_ratio": 3.47,
-          "hist_age": "+2",
-          "macd_hist": 0.96,
-          "value": "8.34B",
-          "ema20": 75.96,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        },
-        {
-          "ticker": "MGNA.JK",
-          "price": 162.0,
-          "spike_ratio": 6.1,
-          "hist_age": "+2",
-          "macd_hist": 2.88,
-          "value": "6.38B",
-          "ema20": 139.17,
-          "ema20_break_age": "+1",
-          "quality": "LOW"
-        },
-        {
-          "ticker": "ICON.JK",
-          "price": 85.0,
-          "spike_ratio": 3.26,
-          "hist_age": "+4",
-          "macd_hist": 2.52,
-          "value": "5.71B",
-          "ema20": 82.19,
-          "ema20_break_age": "+1",
-          "quality": "MED"
-        }
-      ]
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-16 19:42:37",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 41,
-      "duration_text": "5m 3s",
       "data": [
         {
           "ticker": "IFII.JK",
