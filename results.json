@@ -1,27 +1,27 @@
 {
   "status": "success",
-  "generated_at": "2026-12-18 23:13:27",
-  "started_at": "2026-12-18 23:09:48",
-  "finished_at": "2026-12-18 23:13:27",
-  "duration_seconds": 219.2,
-  "duration_text": "3m 39s",
+  "generated_at": "2026-12-21 15:33:49",
+  "started_at": "2026-12-21 15:31:43",
+  "finished_at": "2026-12-21 15:33:49",
+  "duration_seconds": 126.2,
+  "duration_text": "2m 6s",
   "total_tickers": 962,
   "processed": 962,
-  "errors": 46,
+  "errors": 48,
   "candidates": 1,
   "data": [
     {
-      "ticker": "NATO.JK",
-      "ob_range": "925-915",
-      "sl": 914,
-      "sl_pct": 1.1,
-      "tp": 1010.0,
-      "tp_pct": 9.2,
-      "rr": 8.35,
-      "distance": 4.32,
-      "bos_age": 9,
-      "ob_size": 1.04,
-      "score": 84.54
+      "ticker": "PUDP.JK",
+      "ob_range": "212-208",
+      "sl": 207,
+      "sl_pct": 1.9,
+      "tp": 222.0,
+      "tp_pct": 4.7,
+      "rr": 2.46,
+      "distance": 1.89,
+      "bos_age": 1,
+      "ob_size": 1.85,
+      "score": 82.5
     }
   ]
 }
