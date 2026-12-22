@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:04:51",
+  "updated_at": "2026-12-22 18:26:20",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,75 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-22 18:26:20",
+      "candidates": 4,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "2m 22s",
+      "data": [
+        {
+          "ticker": "INCO.JK",
+          "price": 3610.0,
+          "spike_ratio": 1.04,
+          "hist_age": "+1",
+          "macd_hist": 4.62,
+          "value": "29.26B",
+          "ema20": 3557.45,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "ARTO.JK",
+          "price": 530.0,
+          "spike_ratio": 1.13,
+          "hist_age": "+1",
+          "macd_hist": 1.47,
+          "value": "5.00B",
+          "ema20": 526.4,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1710.0,
+          "spike_ratio": 1.59,
+          "hist_age": "+2",
+          "macd_hist": 3.99,
+          "value": "14.97B",
+          "ema20": 1704.73,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        },
+        {
+          "ticker": "CUAN.JK",
+          "price": 358.0,
+          "spike_ratio": 2.05,
+          "hist_age": "+3",
+          "macd_hist": 4.92,
+          "value": "71.84B",
+          "ema20": 350.29,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "11:00",
+      "cron": "5 4 * * 1-5",
+      "generated_at": "2026-12-22 18:23:57",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 48,
+      "duration_text": "4m 25s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "10:00",
