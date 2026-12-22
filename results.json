@@ -1,27 +1,27 @@
 {
   "status": "success",
-  "generated_at": "2026-12-22 02:48:21",
-  "started_at": "2026-12-22 02:46:04",
-  "finished_at": "2026-12-22 02:48:21",
-  "duration_seconds": 136.2,
-  "duration_text": "2m 16s",
+  "generated_at": "2026-12-22 15:37:34",
+  "started_at": "2026-12-22 15:34:03",
+  "finished_at": "2026-12-22 15:37:34",
+  "duration_seconds": 211.1,
+  "duration_text": "3m 31s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 48,
   "candidates": 1,
   "data": [
     {
-      "ticker": "NATO.JK",
-      "ob_range": "925-915",
-      "sl": 914,
-      "sl_pct": 1.1,
-      "tp": 1010.0,
-      "tp_pct": 9.2,
-      "rr": 8.35,
-      "distance": 4.32,
-      "bos_age": 9,
-      "ob_size": 1.04,
-      "score": 84.54
+      "ticker": "ARKO.JK",
+      "ob_range": "1135-1060",
+      "sl": 1058,
+      "sl_pct": 6.7,
+      "tp": 1320.0,
+      "tp_pct": 16.3,
+      "rr": 2.42,
+      "distance": 3.08,
+      "bos_age": 1,
+      "ob_size": 6.41,
+      "score": 82.77
     }
   ]
 }

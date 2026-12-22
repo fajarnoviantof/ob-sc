@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 02:49:24",
+  "updated_at": "2026-12-22 15:38:58",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,78 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "09:00",
+      "cron": "5 2 * * 1-5",
+      "generated_at": "2026-12-22 15:38:57",
+      "candidates": 3,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 23s",
+      "data": [
+        {
+          "ticker": "INCO.JK",
+          "price": 3640.0,
+          "spike_ratio": 1.48,
+          "hist_age": "+1",
+          "macd_hist": 6.53,
+          "value": "24.07B",
+          "ema20": 3560.31,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1705.0,
+          "spike_ratio": 1.39,
+          "hist_age": "+2",
+          "macd_hist": 3.67,
+          "value": "12.39B",
+          "ema20": 1704.25,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        },
+        {
+          "ticker": "CUAN.JK",
+          "price": 350.0,
+          "spike_ratio": 1.36,
+          "hist_age": "+3",
+          "macd_hist": 4.41,
+          "value": "50.19B",
+          "ema20": 349.52,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "09:00",
+      "cron": "5 2 * * 1-5",
+      "generated_at": "2026-12-22 15:37:34",
+      "candidates": 1,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 48,
+      "duration_text": "3m 31s",
+      "data": [
+        {
+          "ticker": "ARKO.JK",
+          "ob_range": "1135-1060",
+          "sl": 1058,
+          "sl_pct": 6.7,
+          "tp": 1320.0,
+          "tp_pct": 16.3,
+          "rr": 2.42,
+          "distance": 3.08,
+          "bos_age": 1,
+          "ob_size": 6.41,
+          "score": 82.77
+        }
+      ]
+    },
     {
       "scanner": "MACD",
       "slot": "17:00",
