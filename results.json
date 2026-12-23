@@ -1,27 +1,13 @@
 {
   "status": "success",
-  "generated_at": "2026-12-23 00:33:28",
-  "started_at": "2026-12-23 00:29:49",
-  "finished_at": "2026-12-23 00:33:28",
-  "duration_seconds": 218.7,
-  "duration_text": "3m 38s",
+  "generated_at": "2026-12-23 15:29:40",
+  "started_at": "2026-12-23 15:26:36",
+  "finished_at": "2026-12-23 15:29:40",
+  "duration_seconds": 183.8,
+  "duration_text": "3m 3s",
   "total_tickers": 962,
   "processed": 962,
-  "errors": 48,
-  "candidates": 1,
-  "data": [
-    {
-      "ticker": "PUDP.JK",
-      "ob_range": "212-208",
-      "sl": 207,
-      "sl_pct": 1.9,
-      "tp": 222.0,
-      "tp_pct": 4.7,
-      "rr": 2.46,
-      "distance": 0.94,
-      "bos_age": 1,
-      "ob_size": 1.87,
-      "score": 83.43
-    }
-  ]
+  "errors": 47,
+  "candidates": 0,
+  "data": []
 }

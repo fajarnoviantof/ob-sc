@@ -1,25 +1,36 @@
 {
   "status": "success",
-  "generated_at": "2026-12-23 00:35:07",
-  "started_at": "2026-12-23 00:33:29",
-  "finished_at": "2026-12-23 00:35:07",
-  "duration_seconds": 98.1,
-  "duration_text": "1m 38s",
+  "generated_at": "2026-12-23 15:31:03",
+  "started_at": "2026-12-23 15:29:40",
+  "finished_at": "2026-12-23 15:31:03",
+  "duration_seconds": 82.6,
+  "duration_text": "1m 22s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
-  "candidates": 1,
+  "candidates": 2,
   "data": [
     {
-      "ticker": "UNTR.JK",
-      "price": 25550.0,
-      "spike_ratio": 3.89,
+      "ticker": "TOWR.JK",
+      "price": 366.0,
+      "spike_ratio": 1.33,
       "hist_age": "+1",
-      "macd_hist": 5.84,
-      "value": "78.86B",
-      "ema20": 24738.45,
+      "macd_hist": 0.49,
+      "value": "10.86B",
+      "ema20": 362.06,
       "ema20_break_age": "+1",
-      "quality": "LOW"
+      "quality": "MED"
+    },
+    {
+      "ticker": "SINI.JK",
+      "price": 9075.0,
+      "spike_ratio": 1.99,
+      "hist_age": "+1",
+      "macd_hist": 37.59,
+      "value": "71.68B",
+      "ema20": 8778.45,
+      "ema20_break_age": "+1",
+      "quality": "MED"
     }
   ]
 }
