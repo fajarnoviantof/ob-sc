@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:29:08",
+  "updated_at": "2026-12-24 17:06:28",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,53 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "10:00",
+      "cron": "5 3 * * 1-5",
+      "generated_at": "2026-12-24 17:06:28",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 48s",
+      "data": [
+        {
+          "ticker": "TOWR.JK",
+          "price": 362.0,
+          "spike_ratio": 0.67,
+          "hist_age": "+1",
+          "macd_hist": 0.23,
+          "value": "13.48B",
+          "ema20": 361.68,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "SINI.JK",
+          "price": 9100.0,
+          "spike_ratio": 2.09,
+          "hist_age": "+1",
+          "macd_hist": 39.19,
+          "value": "80.47B",
+          "ema20": 8780.84,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "10:00",
+      "cron": "5 3 * * 1-5",
+      "generated_at": "2026-12-24 17:04:39",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "4m 11s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "09:00",
