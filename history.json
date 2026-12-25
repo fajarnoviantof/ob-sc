@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 18:30:05",
+  "updated_at": "2026-12-25 20:36:41",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,53 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-25 20:36:41",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 24s",
+      "data": [
+        {
+          "ticker": "TOWR.JK",
+          "price": 362.0,
+          "spike_ratio": 0.67,
+          "hist_age": "+1",
+          "macd_hist": 0.23,
+          "value": "13.48B",
+          "ema20": 361.68,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "SINI.JK",
+          "price": 9100.0,
+          "spike_ratio": 2.09,
+          "hist_age": "+1",
+          "macd_hist": 39.19,
+          "value": "80.47B",
+          "ema20": 8780.84,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-25 20:35:16",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "3m 0s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
@@ -11453,82 +11500,6 @@
       "processed": 962,
       "errors": 43,
       "duration_text": "4m 23s",
-      "data": [
-        {
-          "ticker": "SMGR.JK",
-          "ob_range": "1500-1470",
-          "sl": 1469,
-          "sl_pct": 2.0,
-          "tp": 1680.0,
-          "tp_pct": 12.0,
-          "rr": 5.88,
-          "distance": 5.0,
-          "bos_age": 7,
-          "ob_size": 1.9,
-          "score": 84.06
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "10:00",
-      "cron": "5 3 * * 1-5",
-      "generated_at": "2026-11-24 20:33:12",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 28s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "10:00",
-      "cron": "5 3 * * 1-5",
-      "generated_at": "2026-11-24 20:31:43",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 43,
-      "duration_text": "2m 55s",
-      "data": [
-        {
-          "ticker": "SMGR.JK",
-          "ob_range": "1500-1470",
-          "sl": 1469,
-          "sl_pct": 2.0,
-          "tp": 1680.0,
-          "tp_pct": 12.0,
-          "rr": 5.88,
-          "distance": 5.0,
-          "bos_age": 7,
-          "ob_size": 1.9,
-          "score": 84.06
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "09:00",
-      "cron": "5 2 * * 1-5",
-      "generated_at": "2026-11-24 19:09:55",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 0s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "09:00",
-      "cron": "5 2 * * 1-5",
-      "generated_at": "2026-11-24 19:08:54",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 43,
-      "duration_text": "2m 10s",
       "data": [
         {
           "ticker": "SMGR.JK",
