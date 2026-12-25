@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 21:44:18",
+  "updated_at": "2026-12-25 22:43:04",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,53 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "15:00",
+      "cron": "5 8 * * 1-5",
+      "generated_at": "2026-12-25 22:43:04",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 29s",
+      "data": [
+        {
+          "ticker": "TOWR.JK",
+          "price": 362.0,
+          "spike_ratio": 0.67,
+          "hist_age": "+1",
+          "macd_hist": 0.23,
+          "value": "13.48B",
+          "ema20": 361.68,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "SINI.JK",
+          "price": 9100.0,
+          "spike_ratio": 2.09,
+          "hist_age": "+1",
+          "macd_hist": 39.19,
+          "value": "80.47B",
+          "ema20": 8780.84,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "15:00",
+      "cron": "5 8 * * 1-5",
+      "generated_at": "2026-12-25 22:41:34",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "3m 55s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "14:00",
@@ -11524,44 +11571,6 @@
       "errors": 43,
       "duration_text": "4m 41s",
       "data": []
-    },
-    {
-      "scanner": "MACD",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-24 21:50:26",
-      "candidates": 0,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 59s",
-      "data": []
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-24 21:48:26",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 43,
-      "duration_text": "4m 23s",
-      "data": [
-        {
-          "ticker": "SMGR.JK",
-          "ob_range": "1500-1470",
-          "sl": 1469,
-          "sl_pct": 2.0,
-          "tp": 1680.0,
-          "tp_pct": 12.0,
-          "rr": 5.88,
-          "distance": 5.0,
-          "bos_age": 7,
-          "ob_size": 1.9,
-          "score": 84.06
-        }
-      ]
     }
   ]
 }
