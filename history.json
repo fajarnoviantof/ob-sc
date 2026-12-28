@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 20:02:05",
+  "updated_at": "2026-12-28 23:22:36",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,53 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-28 23:22:35",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "0m 58s",
+      "data": [
+        {
+          "ticker": "RMKE.JK",
+          "price": 306.0,
+          "spike_ratio": 2.03,
+          "hist_age": "+1",
+          "macd_hist": 0.05,
+          "value": "6.52B",
+          "ema20": 303.72,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1710.0,
+          "spike_ratio": 0.89,
+          "hist_age": "+4",
+          "macd_hist": 6.75,
+          "value": "7.59B",
+          "ema20": 1703.53,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "13:00",
+      "cron": "5 6 * * 1-5",
+      "generated_at": "2026-12-28 23:21:37",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "2m 14s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "11:00",
@@ -10358,78 +10405,6 @@
       "processed": 962,
       "errors": 43,
       "duration_text": "6m 1s",
-      "data": [
-        {
-          "ticker": "BBNI.JK",
-          "ob_range": "3440-3370",
-          "sl": 3368,
-          "sl_pct": 2.1,
-          "tp": 3710.0,
-          "tp_pct": 7.8,
-          "rr": 3.77,
-          "distance": 4.94,
-          "bos_age": 10,
-          "ob_size": 1.94,
-          "score": 79.59
-        }
-      ]
-    },
-    {
-      "scanner": "MACD",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-27 20:45:51",
-      "candidates": 3,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 0,
-      "duration_text": "1m 0s",
-      "data": [
-        {
-          "ticker": "MARK.JK",
-          "price": 1005.0,
-          "spike_ratio": 2.39,
-          "hist_age": "+3",
-          "macd_hist": 8.68,
-          "value": "6.70B",
-          "ema20": 975.79,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        },
-        {
-          "ticker": "AKRA.JK",
-          "price": 1295.0,
-          "spike_ratio": 1.25,
-          "hist_age": "+4",
-          "macd_hist": 4.02,
-          "value": "16.36B",
-          "ema20": 1294.62,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        },
-        {
-          "ticker": "MEDC.JK",
-          "price": 1265.0,
-          "spike_ratio": 1.49,
-          "hist_age": "+4",
-          "macd_hist": 13.76,
-          "value": "52.12B",
-          "ema20": 1228.81,
-          "ema20_break_age": "+1",
-          "quality": "HIGH"
-        }
-      ]
-    },
-    {
-      "scanner": "SMC OB",
-      "slot": "11:00",
-      "cron": "5 4 * * 1-5",
-      "generated_at": "2026-11-27 20:44:50",
-      "candidates": 1,
-      "total_tickers": 962,
-      "processed": 962,
-      "errors": 43,
-      "duration_text": "2m 36s",
       "data": [
         {
           "ticker": "BBNI.JK",
