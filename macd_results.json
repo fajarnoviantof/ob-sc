@@ -1,36 +1,36 @@
 {
   "status": "success",
-  "generated_at": "2026-12-26 00:15:01",
-  "started_at": "2026-12-26 00:14:01",
-  "finished_at": "2026-12-26 00:15:01",
-  "duration_seconds": 59.9,
-  "duration_text": "0m 59s",
+  "generated_at": "2026-12-28 16:33:50",
+  "started_at": "2026-12-28 16:31:47",
+  "finished_at": "2026-12-28 16:33:50",
+  "duration_seconds": 122.9,
+  "duration_text": "2m 2s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
   "candidates": 2,
   "data": [
     {
-      "ticker": "TOWR.JK",
-      "price": 362.0,
-      "spike_ratio": 0.67,
+      "ticker": "RMKE.JK",
+      "price": 306.0,
+      "spike_ratio": 2.03,
       "hist_age": "+1",
-      "macd_hist": 0.23,
-      "value": "13.48B",
-      "ema20": 361.68,
+      "macd_hist": 0.05,
+      "value": "6.52B",
+      "ema20": 303.72,
       "ema20_break_age": "+1",
       "quality": "MED"
     },
     {
-      "ticker": "SINI.JK",
-      "price": 9100.0,
-      "spike_ratio": 2.09,
-      "hist_age": "+1",
-      "macd_hist": 39.19,
-      "value": "80.47B",
-      "ema20": 8780.84,
+      "ticker": "TAPG.JK",
+      "price": 1710.0,
+      "spike_ratio": 0.89,
+      "hist_age": "+4",
+      "macd_hist": 6.75,
+      "value": "7.59B",
+      "ema20": 1703.53,
       "ema20_break_age": "+1",
-      "quality": "MED"
+      "quality": "HIGH"
     }
   ]
 }
