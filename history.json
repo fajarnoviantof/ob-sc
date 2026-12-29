@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 00:05:58",
+  "updated_at": "2026-12-30 00:59:37",
   "keep_days": 31,
   "slots": [
     "09:00",
@@ -12,6 +12,53 @@
     "17:00"
   ],
   "history": [
+    {
+      "scanner": "MACD",
+      "slot": "17:00",
+      "cron": "5 10 * * 1-5",
+      "generated_at": "2026-12-30 00:59:37",
+      "candidates": 2,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 0,
+      "duration_text": "1m 51s",
+      "data": [
+        {
+          "ticker": "RMKE.JK",
+          "price": 306.0,
+          "spike_ratio": 2.03,
+          "hist_age": "+1",
+          "macd_hist": 0.05,
+          "value": "6.52B",
+          "ema20": 303.72,
+          "ema20_break_age": "+1",
+          "quality": "MED"
+        },
+        {
+          "ticker": "TAPG.JK",
+          "price": 1710.0,
+          "spike_ratio": 0.89,
+          "hist_age": "+4",
+          "macd_hist": 6.75,
+          "value": "7.59B",
+          "ema20": 1703.53,
+          "ema20_break_age": "+1",
+          "quality": "HIGH"
+        }
+      ]
+    },
+    {
+      "scanner": "SMC OB",
+      "slot": "17:00",
+      "cron": "5 10 * * 1-5",
+      "generated_at": "2026-12-30 00:57:45",
+      "candidates": 0,
+      "total_tickers": 962,
+      "processed": 962,
+      "errors": 47,
+      "duration_text": "4m 46s",
+      "data": []
+    },
     {
       "scanner": "MACD",
       "slot": "16:00",
