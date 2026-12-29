@@ -1,10 +1,10 @@
 {
   "status": "success",
-  "generated_at": "2026-12-29 16:18:23",
-  "started_at": "2026-12-29 16:16:40",
-  "finished_at": "2026-12-29 16:18:23",
-  "duration_seconds": 103.3,
-  "duration_text": "1m 43s",
+  "generated_at": "2026-12-29 17:47:52",
+  "started_at": "2026-12-29 17:45:46",
+  "finished_at": "2026-12-29 17:47:52",
+  "duration_seconds": 126.3,
+  "duration_text": "2m 6s",
   "total_tickers": 962,
   "processed": 962,
   "errors": 0,
@@ -16,7 +16,7 @@
       "spike_ratio": 1.63,
       "hist_age": "+1",
       "macd_hist": 3.49,
-      "value": "519.09B",
+      "value": "521.77B",
       "ema20": 2988.75,
       "ema20_break_age": "+1",
       "quality": "MED"
@@ -27,7 +27,7 @@
       "spike_ratio": 3.59,
       "hist_age": "+1",
       "macd_hist": 0.25,
-      "value": "14.00B",
+      "value": "14.04B",
       "ema20": 1989.82,
       "ema20_break_age": "+1",
       "quality": "LOW"
@@ -60,7 +60,7 @@
       "spike_ratio": 0.71,
       "hist_age": "+4",
       "macd_hist": 8.04,
-      "value": "33.31B",
+      "value": "33.50B",
       "ema20": 3562.62,
       "ema20_break_age": "+1",
       "quality": "MED"
